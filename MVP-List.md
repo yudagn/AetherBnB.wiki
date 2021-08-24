@@ -6,9 +6,9 @@
 * Users can add a profile picture and a bio, or fill it out at a later date.
 * If invalid credentials are input on log in, correct error messaes will be displayed which will disappear on navigating away from log in.
 
-Listings
-Users can create their own listings - create, edit, destroy listing
-Users can view other's listings
+## Listings
+* Users can create their own listings - create, edit, destroy listing
+* Users can view other's listings
 
 
 Bookings
