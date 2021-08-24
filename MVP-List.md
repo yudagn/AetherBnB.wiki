@@ -22,9 +22,9 @@
 * Users can add a rating to the review
 * Users cannot leave reviews if not logged in
 
-## Search for listings
+## Search for listings (2 days)
 * Users can search for listings filtering by location or use the provided map
 * Listings that fit the criteria are shown on the list or map
 
-## Production README
+## Production README (0.5 days)
 
