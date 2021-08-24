@@ -1,7 +1,7 @@
 ## 1. Hosting on Heroku 
 
 ## 2. Authentication
-     * Users can sign up for new accounts, log in, log out.
+* Users can sign up for new accounts, log in, log out.
      * Users can use a demo login with full site access without signing up.
      * Users can add a profile picture and a bio, or fill it out at a later date.
      * If invalid credentials are input on log in, correct error messaes will be displayed which will disappear on navigating away from log in.
