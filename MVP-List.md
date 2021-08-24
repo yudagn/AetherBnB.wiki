@@ -21,6 +21,7 @@
 * Reviews will have a form to fill out about the rental
 * Users can add a rating to the review
 * Users cannot leave reviews if not logged in
+* Users can view their own reviews on their profile
 
 ## 6. Search for listings (2 days)
 * Users can search for listings filtering by location or use the provided map
