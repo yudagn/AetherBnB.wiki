@@ -6,25 +6,25 @@
 * Users can add a profile picture and a bio, or fill it out at a later date.
 * If invalid credentials are input on log in, correct error messaes will be displayed which will disappear on navigating away from log in.
 
-## Listings (2 days)
+## 3. Listings (2 days)
 * Users can create their own listings - create, edit, destroy listing
 * Users can view other's listings
 
 
-## Bookings (2 days)
+## 4. Bookings (2 days)
 * Users can book a rental property
 * Users can cancel a booking
 
-## Reviews (2 days)
+## 5. Reviews (2 days)
 * All reviews are visible for Users
 * Users can write and edit reviews or delete reviews on a rental
 * Reviews will have a form to fill out about the rental
 * Users can add a rating to the review
 * Users cannot leave reviews if not logged in
 
-## Search for listings (2 days)
+## 6. Search for listings (2 days)
 * Users can search for listings filtering by location or use the provided map
 * Listings that fit the criteria are shown on the list or map
 
-## Production README (0.5 days)
+## 7. Production README (0.5 days)
 
