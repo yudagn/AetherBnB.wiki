@@ -32,6 +32,8 @@
 
   - `guest_id` references `Users`
   - `listing_id` references `Listings`
+  - index on `guest_id`
+  - index on 'listing_id'
 
 ## `Listings`
 
