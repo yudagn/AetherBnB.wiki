@@ -15,7 +15,7 @@
 
 ## `Bookings`
 
-| clumn name    | data type | details                        |
+| column name    | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `start_date`  | datetime  | not null                       |
