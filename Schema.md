@@ -53,19 +53,24 @@
 
 ## `Reviews`
 
-| clumn name  | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| start_date  | datetime  | not null                       |
-| end_date    | datetime  | not null                       |
-| num_guests  | integer   | not null                       |
-| guest_id    | integer   | not null, indexed, foreign key |
-| listing_id  | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `body`          | text      | not null                       |
+| `rating`        | integer   | not null                       |
+| `guest_id`      | integer   | not null, indexed, foreign key |
+| `listing_id`    | integer   | not null, indexed, foreign key |
+| `cleanliness`   | integer   | not null                       |
+| `communication` | integer   | not null                       |
+| `check_in`      | integer   | not null                       |
+| `accuracy`      | integer   | not null                       |
+| `location`      | integer   | not null                       |
+| `value`         | integer   | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
-  - `host_id` references `Users`
   - `guest_id` references `Users`
   - `listing_id` references `Listings`
-  - index on `host_id`
-  - index on `host_id`
+  - index on `guest_id`
+  - index on `listing_id`
+  - rating is an average out of 5 stars of `cleanliness, communication, check_in, accuracy, location` and `value`
