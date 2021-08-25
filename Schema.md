@@ -15,6 +15,17 @@
 
 ## `Bookings`
 
+| clumn name    | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `start_date`  | datetime  | not null                       |
+| `end_date`    | datetime  | not null                       |
+| `num_guests`  | integer   | not null                       |
+| `guest_id`    | integer   | not null, indexed, foreign key |
+| `listing_id`  | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
 ## `Listings`
 
 | column name   | data type | details                        |
