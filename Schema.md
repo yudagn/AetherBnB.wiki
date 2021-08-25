@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `users`
+## `Users`
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
@@ -13,9 +13,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## `bookings`
+## `Bookings`
 
-## `listings`
+## `Listings`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -30,4 +30,4 @@
 | `created_at`  | datetime  | not_null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `reviews`
+## `Reviews`
