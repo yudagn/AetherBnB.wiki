@@ -15,7 +15,7 @@
 * Users can book a rental property
 * Users can cancel a booking
 
-## 5. Reviews (2 days)
+## 5. Reviews (3 days)
 * All reviews are visible for Users
 * Users can write and edit reviews or delete reviews on a rental
 * Reviews will have a form to fill out about the rental
@@ -23,7 +23,7 @@
 * Users cannot leave reviews if not logged in
 * Users can view their own reviews on their profile
 
-## 6. Search for listings (2 days)
+## 6. Search for listings (3 days)
 * Users can search for listings filtering by location or use the provided map
 * Listings that fit the criteria are shown on the list or map
 
