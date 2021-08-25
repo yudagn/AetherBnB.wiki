@@ -1,6 +1,6 @@
 ## 1. Hosting on Heroku (0.5 days)
 
-## 2. Authentication (2 days)
+## 2. Authentication/Home Page (2 days)
 * Users can sign up for new accounts, log in, log out.
 * Users can use a demo login with full site access without signing up.
 * Users can add a profile picture and a bio, or fill it out at a later date.
