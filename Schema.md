@@ -30,6 +30,9 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+  - `guest_id` references `Users`
+  - `listing_id` references `Listings`
+
 ## `Listings`
 
 | column name   | data type | details                        |
@@ -45,6 +48,9 @@
 | `created_at`  | datetime  | not_null                       |
 | `updated_at`  | datetime  | not null                       |
 
+  - `host_id` references `Users`
+  - index on `host_id`
+
 ## `Reviews`
 
 | clumn name  | data type | details                        |
@@ -57,3 +63,9 @@
 | listing_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+  - `host_id` references `Users`
+  - `guest_id` references `Users`
+  - `listing_id` references `Listings`
+  - index on `host_id`
+  - index on `host_id`
