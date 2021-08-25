@@ -17,4 +17,17 @@
 
 ## `listings`
 
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `description` | string    | not null                       |
+| `host_id`     | integer   | not null, indexed, foreign key |
+| `address`     | string    | not null                       |
+| `latitute`    | float     | not null                       |
+| `longitude`   | float     | not null                       |
+| `price`       | float     | not null                       |
+| `created_at`  | datetime  | not_null                       |
+| `updated_at`  | datetime  | not null                       |
+
 ## `reviews`
