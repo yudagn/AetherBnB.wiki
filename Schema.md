@@ -50,7 +50,7 @@
 | `num_beds`    | integer   | not null                       |
 | `latitute`    | float     | not null                       |
 | `longitude`   | float     | not null                       |
-| `price`       | float     | not null                       |
+| `price`       | integer   | not null                       |
 | `created_at`  | datetime  | not_null                       |
 | `updated_at`  | datetime  | not null                       |
 
