@@ -47,6 +47,7 @@
 | `state`       | string    | not null                       |
 | `city`        | string    | not null                       |
 | `zip_code`    | integer   | not null                       |
+| `num_beds`    | integer   | not null                       |
 | `latitute`    | float     | not null                       |
 | `longitude`   | float     | not null                       |
 | `price`       | float     | not null                       |
@@ -79,3 +80,5 @@
   - index on `guest_id`
   - index on `listing_id`
   - rating is an average out of 5 stars of `cleanliness, communication, check_in, accuracy, location` and `value`
+
+# `Bonus` -- `Amenities`
