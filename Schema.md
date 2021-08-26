@@ -44,6 +44,8 @@
 | `description` | string    | not null                       |
 | `host_id`     | integer   | not null, indexed, foreign key |
 | `address`     | string    | not null                       |
+| `address`     | string    | not null                       |
+| `address`     | string    | not null                       |
 | `latitute`    | float     | not null                       |
 | `longitude`   | float     | not null                       |
 | `price`       | float     | not null                       |
