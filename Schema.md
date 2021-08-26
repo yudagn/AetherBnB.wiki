@@ -44,8 +44,9 @@
 | `description` | string    | not null                       |
 | `host_id`     | integer   | not null, indexed, foreign key |
 | `address`     | string    | not null                       |
-| `address`     | string    | not null                       |
-| `address`     | string    | not null                       |
+| `state`       | string    | not null                       |
+| `city`        | string    | not null                       |
+| `zip_code`    | integer   | not null                       |
 | `latitute`    | float     | not null                       |
 | `longitude`   | float     | not null                       |
 | `price`       | float     | not null                       |
@@ -57,8 +58,8 @@
 
 ## `Reviews`
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `body`          | text      | not null                       |
 | `rating`        | integer   | not null                       |
