@@ -56,6 +56,7 @@
 
   - `host_id` references `Users`
   - index on `host_id`
+  - `listing` has a `rating`
 
 ## `Reviews`
 
