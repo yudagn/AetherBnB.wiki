@@ -1,2 +1,2 @@
 # HTML 
- - `GET / StaticPagesCotroller#root`
+ - `GET /` `StaticPagesCotroller#root`
