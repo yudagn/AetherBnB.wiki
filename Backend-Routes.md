@@ -36,5 +36,5 @@
 
 ### `reviews`
 - `POST /api/bookings/:booking_id/reviews` - users create review from past bookings 
-- `GET /api/reviews/`
+- `GET /api/listings/:listings_id`
 - `PATCH /api/users/:users_id/reviews` - edit reviews on users page
