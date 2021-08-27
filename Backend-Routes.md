@@ -8,7 +8,7 @@
 - `GET /api/users/:id` - returns details of a single user, their reservations, and their owned listings, and the reviews they've left
 - `POST /api/users` - sign up a new user 
 - `PATCH /api/users/:id` - edit a user (only when id is current user)
-- `DELETE /api/users` - deletes account
+- `DELETE /api/users/:id` - deletes account
 
 ##
 
