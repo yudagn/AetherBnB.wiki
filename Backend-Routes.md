@@ -30,6 +30,7 @@
 ### `bookings`
 - `POST /api/listings/:listing_id/bookings` - make a booking from the listing page
 - `GET /api/users/:user_id/bookings` - show users bookings
+- `PATCH /api/users/:user_id/bookings/:booking_id:`
 - `DELETE /api/bookings/:id` - cancel bookings
 
 ##
