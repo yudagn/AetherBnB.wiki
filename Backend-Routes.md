@@ -19,7 +19,7 @@
 ##
 
 ### `listings`
-- `GET /api/listings/search` - custom route returns listings filtered by search
+- `GET /api/listings` - custom route returns listings filtered by search
 - `GET /api/listings/:id` - returns listing
 - `POST /api/listings` - create a listing
 - `PATCH /api/listings/:id` - edit a listing
