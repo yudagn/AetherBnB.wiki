@@ -5,9 +5,36 @@
 ## API Endpoints
 
 ### `users`
-- `GET /api/sips/:sip_id/users` returns list of users that liked a particular sip
-- `GET /api/replies/:reply_id/users` returns list of users that liked a particular reply
-- `GET /api/users/:id` - returns details of a single user, their sips, and their followed users and followers for the user's profile page
-- `POST /api/users` - sign up a new user, returns current user information (the new user)
+- `GET /api/users/:id` - returns details of a single user, their reservations, and their owned listings, and the reviews they've left
+- `POST /api/users` - sign up a new user 
 - `PATCH /api/users/:id` - edit a user (only when id is current user)
-- `GET /api/users/search` - custom route, used with a query string, returns users matching a search for the search suggestions and people tab of the search results
+- `DELETE /api/users` - deletes account
+
+##
+
+### `session`
+- `POST /api/session` - sign user in
+- `DELETE api/session` - log out user
+
+##
+
+### `listings`
+- `GET /api/listings/search` - custom route returns listings filtered by search
+- `GET /api/listings/:id` - returns listing
+- `POST /api/listings` - create a listing
+- `PATCH /api/listings/:id` - edit a listing
+- `DELETE /api/listings/:id` - delete a listing
+
+##
+
+### `bookings`
+- `POST /api/listings/:listing_id/bookings` - make a booking from the listing page
+- `GET /api/users/:user_id/bookings` - show users bookings
+- `DELETE /api/bookings/:id` - cancel bookings
+
+##
+
+### `reviews`
+- `POST /api/bookings/:booking_id/reviews` - users create review from past bookings 
+- `GET /api/reviews/`
+- `PATCH /api/users/:users_id/reviews` - edit reviews on users page
