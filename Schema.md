@@ -15,7 +15,7 @@
 | `updated_at`      | datetime  | not null                  |
 
   - index on `email, unique: true`
-  - index on `name`
+  - index on `first_name, last_name`
   - index on `session_token, unique: true`
 
 ## `Bookings`
