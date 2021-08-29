@@ -6,7 +6,8 @@
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
-| `name`            | string    | not null, indexed         |
+| `first_name`      | string    | not null, indexed         |
+| `last_name`       | string    | not null, indexed         |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `bio`             | text      |                           |
