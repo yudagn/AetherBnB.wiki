@@ -6,4 +6,5 @@ Welcome to the AetherBnB wiki!
 [Schema](https://github.com/yudagn/AetherBnB/wiki/Schema)
 
 [Backend Routes](https://github.com/yudagn/AetherBnB/wiki/Backend-Routes)
+
 [Sample State](https://github.com/yudagn/AetherBnB/wiki/Sample-State)
