@@ -65,7 +65,7 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `body`          | text      | not null                       |
-| `rating`        | integer   | not null                       |
+| `rating`        | float     | not null                       |
 | `guest_id`      | integer   | not null, indexed, foreign key |
 | `listing_id`    | integer   | not null, indexed, foreign key |
 | `cleanliness`   | integer   | not null                       |
