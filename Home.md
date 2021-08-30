@@ -8,3 +8,5 @@ Welcome to the AetherBnB wiki!
 [Backend Routes](https://github.com/yudagn/AetherBnB/wiki/Backend-Routes)
 
 [Sample State](https://github.com/yudagn/AetherBnB/wiki/Sample-State)
+
+[Frontend Routes](https://github.com/yudagn/AetherBnB/wiki/Frontend-Routes)
