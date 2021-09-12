@@ -28,6 +28,7 @@
 | `num_guests`  | integer   | not null                       |
 | `guest_id`    | integer   | not null, indexed, foreign key |
 | `listing_id`  | integer   | not null, indexed, foreign key |
+| `price`       | float     | not null                       |   
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
