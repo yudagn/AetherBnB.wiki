@@ -23,9 +23,12 @@
 * Users cannot leave reviews if not logged in
 * Users can view their own reviews on their profile
 
-## 6. Search for listings (3 days)
-* Users can search for listings filtering by location or use the provided map
-* Listings that fit the criteria are shown on the list or map
+## 6. Search for listings (2 days)
+* Users can search for listings filtering by city
+* Listings that fit the criteria are shown on the list and map
 
-## 7. Production README (0.5 days)
+## 7. Bits and Pieces (1 day)
+* User can update their profile
+
+## 8. Production README (0.5 days)
 
