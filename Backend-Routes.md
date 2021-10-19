@@ -28,14 +28,14 @@
 ##
 
 ### `bookings`
-- `POST /api/listings/:listing_id/bookings` - make a booking from the listing page
-- `GET /api/users/:user_id/bookings` - show users bookings
+- `POST /api/bookings` - make a booking from the listing page
+- `GET /api/bookings` - show users bookings
+- `GET /ap[i/booking/:id` - show individual booking
 - `DELETE /api/bookings/:id` - cancel bookings
 
 ##
 
 ### `reviews`
-- `POST /api/bookings/:booking_id/reviews` - users create review from past bookings 
-- `GET /api/listings/:listing_id/reviews` - shows all reviews for that listing
-- `PATCH /api/users/:user_id/reviews/:id` - edit reviews on users page
+- `POST /api/reviews` - users create review from past bookings 
+- `GET /api/reviews` - shows all reviews for that listing
 - `DELETE /api/reviews/:id` 
