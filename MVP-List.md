@@ -1,3 +1,5 @@
+AetherBnB is a clone of Airbnb -- an application where users can rent properties to stay at.
+
 ## 1. Hosting on Heroku (0.5 days)
 
 ## 2. Authentication/Home Page (2 days)
