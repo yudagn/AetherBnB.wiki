@@ -8,6 +8,7 @@ AetherBnB is a clone of Airbnb -- an application where users can rent properties
 * Users can add a profile picture and a bio.
 * Users can update their profile.
 * If invalid credentials are input on log in, correct error messages will be displayed which will disappear upon navigating away from the log in page.
+* Landing page for site.
 
 ## 3. Listings (2 days)
 * Users can create their own listings - create, edit, destroy listing
