@@ -8,15 +8,23 @@
 - `/listings/`
    - MapComponent
    - ListingIndex
-- `/listings/:id`
+- `/listings/:city`
+   - ListingIndex - filtered
+- `/listings/show/:listingId`
    - BookingForm
-      - CalendarComponent
+     - CalendarComponent
      - ReviewsIndex
      - MapComponent
-- `/users/:id/`
+- `/users/show/:userId/`
    - ProfileComponent
    - ReviewsIndex
+- `/user/:userId/edit-photo`
+   - UpdateUserPhotoComonent
 - `/users/:id/bookings`
   - BookingsIndex
        - ReviewForm
+- `/listing/:listingId/booking/:bookingId`
+  - BookingShowComponent
+- `/new/listing`
+  - CreateListingComponent
       
