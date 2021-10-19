@@ -28,7 +28,7 @@ AetherBnB is a clone of Airbnb -- an application where users can rent properties
 * Users cannot leave reviews if they haven't rented a property
 * Users can view their own reviews on their profile
 
-## 6. Search for listings (2 days)
+## 6. Search for listings (1 days)
 * Users can search for listings filtering by city
 * Listings that fit the criteria are shown on the list and map
 
