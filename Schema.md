@@ -83,5 +83,3 @@
   - index on `guest_id`
   - index on `listing_id`
   - rating is an average out of 5 stars of `cleanliness, communication, check_in, accuracy, location` and `value`
-
-# `Bonus` -- `Amenities`
