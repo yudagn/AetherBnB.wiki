@@ -129,6 +129,7 @@
 
   errors: {
       login: ['Invalid credentials'],
+      review: ['Please fill out all fields']
   },
 
   session: {
