@@ -75,7 +75,7 @@
 
           27: {
               id: 27,
-              title: 'Lovely home on the river'
+              title: 'Lovely home on the river',
               host_id: 6,
               address: '438 Fordon Place',
               state: 'New York',
