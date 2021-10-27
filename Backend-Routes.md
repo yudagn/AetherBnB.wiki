@@ -31,11 +31,4 @@
 - `POST /api/bookings` - make a booking from the listing page
 - `GET /api/bookings` - show users bookings
 - `GET /ap[i/booking/:id` - show individual booking
-- `DELETE /api/bookings/:id` - cancel bookings
-
-##
-
-### `reviews`
-- `POST /api/reviews` - users create review from past bookings 
-- `GET /api/reviews` - shows all reviews for that listing
-- `DELETE /api/reviews/:id` 
+- `DELETE /api/bookings/:id` - cancel bookings 
