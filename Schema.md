@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `Users`
+## `users`
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
@@ -18,7 +18,7 @@
   - index on `first_name, last_name`
   - index on `session_token, unique: true`
 
-## `Bookings`
+## `bookings`
 
 | column name    | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -37,7 +37,7 @@
   - index on `guest_id`
   - index on `listing_id`
 
-## `Listings`
+## `listings`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -60,7 +60,7 @@
   - index on `host_id`
   - `listing` has a `rating`
 
-## `Reviews`
+## `reviews`
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
