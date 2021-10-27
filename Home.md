@@ -1,5 +1,5 @@
 Welcome to the AetherBnB wiki!
-[Live site]()
+- [Live site]()
 
 ## Design Docs
 [MVP List](https://github.com/yudagn/AetherBnB/wiki/MVP-List) 
