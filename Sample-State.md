@@ -8,19 +8,6 @@
               lname: 'User',
               email: "demouser@gmail.com",
               bio: "I'm a demo user!",
-              reviews: {
-                        id: 736,
-                        body: 'I had a wonderful time, the host was wonderful to work with!',
-                        rating: 4.833,
-                        guest_id: 1,
-                        listing_id: 27,
-                        cleanliness: 5,
-                        communication: 5,
-                        check_in: 5,
-                        accuracy: 5,
-                        location: 4,
-                        value: 5
-             }
            },
 
           6: {
@@ -29,19 +16,6 @@
               lname: 'Shaw',
               email: 'alex845@gmail.com',
               bio: 'I love visting new places!',
-              reviews: {
-                        id: 468,
-                        body: 'It was alright',
-                        rating: 4.833,
-                        guest_id: 6,
-                        listing_id: 6,
-                        cleanliness: 5,
-                        communication: 5,
-                        check_in: 5,
-                        accuracy: 5,
-                        location: 4,
-                        value: 5
-             }
           }
       },
 
@@ -58,19 +32,6 @@
               latitude: 62.5803720258815,
               longitude: 119.443205948438,
               price: 474,
-              reviews: {
-                        id: 468,
-                        body: 'It was alright',
-                        rating: 4.833,
-                        guest_id: 6,
-                        listing_id: 6,
-                        cleanliness: 5,
-                        communication: 5,
-                        check_in: 5,
-                        accuracy: 5,
-                        location: 4,
-                        value: 5
-             }
            },
 
           27: {
@@ -85,19 +46,6 @@
               latitude: 41.722557,
               longitude: -73.948838,
               price: 100,
-              reviews: {
-                        id: 736,
-                        body: 'I had a wonderful time, the host was wonderful to work with!',
-                        rating: 4.833,
-                        guest_id: 1,
-                        listing_id: 27,
-                        cleanliness: 5,
-                        communication: 5,
-                        check_in: 5,
-                        accuracy: 5,
-                        location: 4,
-                        value: 5
-             }
           }
     },
 
@@ -118,7 +66,37 @@
             num_guests: 5,
             guest_id: 6,
             listing_id: 84
-        }
+        },
+    reviews: {
+              736: {
+                    id: 736,
+                    body: 'I had a wonderful time, the host was wonderful to work with!',
+                    rating: 4.833,
+                    guest_id: 1,
+                    listing_id: 27,
+                    cleanliness: 5,
+                    communication: 5,
+                    check_in: 5,
+                    accuracy: 5,
+                    location: 4,
+                    value: 5
+                   },
+              427: {
+                    id: 468,
+                    body: 'It was alright',
+                    rating: 4.833,
+                    guest_id: 6,
+                    listing_id: 6,
+                    cleanliness: 5,
+                    communication: 5,
+                    check_in: 5,
+                    accuracy: 5,
+                    location: 4,
+                    value: 5
+                  }
+             }
+             }
+       }
     },
 
   },
