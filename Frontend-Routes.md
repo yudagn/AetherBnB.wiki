@@ -26,7 +26,7 @@
        - ReviewForm
 - `/listing/:listingId/booking/:bookingId`
   - BookingShowComponent
-        - - AuthRoute - User must be logged in
+         - AuthRoute - User must be logged in
 - `/new/listing`
   - CreateListingComponent
         - AuthRoute - User must be logged in
