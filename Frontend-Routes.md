@@ -20,11 +20,14 @@
    - ReviewsIndex
 - `/user/:userId/edit-photo`
    - UpdateUserPhotoComonent
+         - AuthRoute - User must be logged in
 - `/users/:id/bookings`
   - BookingsIndex
        - ReviewForm
 - `/listing/:listingId/booking/:bookingId`
   - BookingShowComponent
+        - - AuthRoute - User must be logged in
 - `/new/listing`
   - CreateListingComponent
+        - AuthRoute - User must be logged in
       
