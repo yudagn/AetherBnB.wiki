@@ -11,7 +11,7 @@ AetherBnB is a clone of Airbnb -- an application where users can rent properties
 * Landing page for site.
 
 ## 3. Listings (2 days)
-* Users can create their own listings - create, edit, destroy listing
+* Users can create their own listings - create, edit listing
 * Users can view other's listings
 
 
